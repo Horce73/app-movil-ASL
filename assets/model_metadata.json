@@ -1,0 +1,53 @@
+{
+  "input_type": "landmarks",
+  "feature_size": 63,
+  "num_landmarks": 21,
+  "coordinates": [
+    "x",
+    "y",
+    "z"
+  ],
+  "normalization": "wrist_centered_maxnorm_handedness_canonical",
+  "class_mode": "all",
+  "num_classes": 29,
+  "class_names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "del",
+    "nothing",
+    "space"
+  ],
+  "splits": {
+    "train": 93600,
+    "validation": 10029,
+    "test": 10029
+  },
+  "metrics": {
+    "test_accuracy": 0.9713829755783081,
+    "test_loss": 0.11011458933353424
+  }
+}
